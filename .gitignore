@@ -1,0 +1,12 @@
+# Ignore environment file
+.env
+
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+
+# Editor directories
+.vscode/
+
+# OS files
+.DS_Store
